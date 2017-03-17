@@ -33,3 +33,9 @@ In the ticket interface, a new line is added to include support times and intern
 ![](https://github.com/glpi-project/spec/blob/master/screenshots/Ticket_EN.png)
 
 # Change in database
+
+**glpi_slas** renamed to **glpi_slms**.
+
+**glpi_slts** : Adding the fields **slm_type** to tag the type SLA or OLA
+ 
+Question: What name for table glpi_slts?
