@@ -9,7 +9,7 @@ Current Scheme of SLA Operation:
 # Changing the functioning of SLAs
 
 ## 1. SLM
-The object that was previously named SLA will be renamed SLM (Service Level Mangement)
+The object that was previously named SLA will be renamed SLM (Service Level Management)
 This object will contain two sub-objects SLA and OLA.
 
 Diagram showing the new functioning: 
