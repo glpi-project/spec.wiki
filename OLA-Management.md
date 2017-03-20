@@ -57,6 +57,7 @@ Adding the dates in the ticket for the takeover time and the internal resolution
 **glpi_slas** renamed to **glpi_slms**.
 
 **glpi_slts** : Adding the fields **slm_type** to tag the type SLA or OLA
+
 Question: What name for table glpi_slts?
 
 **glpi_tickets** : 
