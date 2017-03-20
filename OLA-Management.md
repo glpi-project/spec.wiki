@@ -32,6 +32,26 @@ In the ticket interface, a new line is added to include support times and intern
 
 ![](https://github.com/glpi-project/spec/blob/master/screenshots/Ticket_EN.png)
 
+# Impact 
+
+Adding the dates in the ticket for the takeover time and the internal resolution time will involve various modifications in the core of GLPI:
+*  Added columns in the ticket list:
+   - Internal time to own
+   - Internal time to own + Progress
+   - Internal time to own exceedeed
+   - OLA Internal time to own
+   - Internal time to resolve
+   - Internal time to resolve + Progress
+   - Internal time to resolve exceedeed
+   - OLA time to resolve
+   - OLA Escalation level
+
+* Added in the rules in the criteria and actions:
+   - Criteria: OLA time to own
+   - Criteria: OLA time to resolve
+   - Action: OLA time to own
+   - Action: OLA time to resolve
+
 # Change in database
 
 **glpi_slas** renamed to **glpi_slms**.
@@ -41,8 +61,8 @@ Question: What name for table glpi_slts?
 
 **glpi_tickets** : 
 - Renaming the fields : 
-* "due date" to "time_to_resolve"
-* "sla_waiting_duration" to "slm_waiting_duration"
+    * "due date" to "time_to_resolve"
+    * "sla_waiting_duration" to "slm_waiting_duration"
 
 - Adding the fields : 
 
