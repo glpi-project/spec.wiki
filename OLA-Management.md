@@ -37,5 +37,21 @@ In the ticket interface, a new line is added to include support times and intern
 **glpi_slas** renamed to **glpi_slms**.
 
 **glpi_slts** : Adding the fields **slm_type** to tag the type SLA or OLA
- 
 Question: What name for table glpi_slts?
+
+**glpi_tickets** : 
+- Renaming the fields : 
+* "due date" to "time_to_resolve"
+* "sla_waiting_duration" to "slm_waiting_duration"
+
+- Adding the fields : 
+
+| Columns                       |     Type      |   Null    |  Default |
+| ------------------------------| ------------- | --------- |--------- |
+| olas_ttr_id                   |    int(11)    |      No   |    0     |
+| olas_tto_id                   |    int(11)    |      No   |    0     |
+| internal_time_to_resolve      |    int(11)    |      No   |    0     |
+| internal_time_to_own          |    int(11)    |      No   |    0     |
+| olas_ttr_levels_id            |    int(11)    |      No   |    0     |
+
+
