@@ -71,8 +71,8 @@ Question: What name for table glpi_slts?
 | ------------------------------| ------------- | --------- |--------- |
 | olas_ttr_id                   |    int(11)    |      No   |    0     |
 | olas_tto_id                   |    int(11)    |      No   |    0     |
-| internal_time_to_resolve      |    datetime   |      No   |    0     |
-| internal_time_to_own          |    datetime    |      No   |    0     |
+| internal_time_to_resolve      |    datetime   |      Yes  |   NULL   |
+| internal_time_to_own          |    datetime   |      Yes  |   NULL   |
 | olas_ttr_levels_id            |    int(11)    |      No   |    0     |
 
 
