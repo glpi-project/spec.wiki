@@ -75,7 +75,6 @@ Creating a table **glpi_olas**
 | date_creation         |    datetime     |      Yes  |   NULL  |
 | slms_id               |    int(11)      |      No   |    0    |
 
-Question: What name for table glpi_slts?
 
 **glpi_tickets** : 
 - Renaming the fields : 
