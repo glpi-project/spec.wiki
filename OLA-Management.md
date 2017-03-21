@@ -56,7 +56,24 @@ Adding the dates in the ticket for the takeover time and the internal resolution
 
 **glpi_slas** renamed to **glpi_slms**.
 
-**glpi_slts** : Adding the fields **slm_type** to tag the type SLA or OLA
+**glpi_slts** renamed to **glpi_slas**.
+
+Creating a table **glpi_olas**
+
+| Columns               |     Type        |   Null    | Default |
+| ----------------------| --------------- | ----------|---------|
+| id                    |    int(11)      |      No   |         |
+| name                  |    varchar(255) |      No   |    0    |
+| entities_id           |    int(11)      |      No   |    0    |
+| is_recursive          |    tinyint(1)   |      No   |    0    |
+| type                  |    int(11)      |      No   |    0    |
+| comment               |    text         |      No   |         |
+| number_time           |    int(11)      |      No   |    0    |
+| date_mod              |    datetime     |      Yes  |         |
+| definition_time       |    varchar(255) |      Yes  |   NULL  |
+| end_of_working_day    |    tinyint(1)   |      No   |    0    |
+| date_creation         |    datetime     |      Yes  |   NULL  |
+| slms_id               |    int(11)      |      No   |    0    |
 
 Question: What name for table glpi_slts?
 
