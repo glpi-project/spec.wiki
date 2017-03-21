@@ -57,6 +57,9 @@ Adding the dates in the ticket for the takeover time and the internal resolution
 **glpi_slas** renamed to **glpi_slms**.
 
 **glpi_slts** renamed to **glpi_slas**.
+- Renaming the fields : 
+    * "slas_id" to "slms_id"
+    * "sla_waiting_duration" to "slm_waiting_duration"
 
 Creating a table **glpi_olas**
 
@@ -78,8 +81,10 @@ Creating a table **glpi_olas**
 
 **glpi_tickets** : 
 - Renaming the fields : 
-    * "due date" to "time_to_resolve"
+    * "due_date" to "time_to_resolve"
     * "sla_waiting_duration" to "slm_waiting_duration"
+    * "slts_tto_id" to "slas_tto_id"
+    * "slts_ttr_id" to "slas_ttr_id"
 
 - Adding the fields : 
 
@@ -89,6 +94,6 @@ Creating a table **glpi_olas**
 | olas_tto_id                   |    int(11)    |      No   |    0     |
 | internal_time_to_resolve      |    datetime   |      Yes  |   NULL   |
 | internal_time_to_own          |    datetime   |      Yes  |   NULL   |
-| olas_ttr_levels_id            |    int(11)    |      No   |    0     |
+| ttr_olaslevels_id             |    int(11)    |      No   |    0     |
 
 
