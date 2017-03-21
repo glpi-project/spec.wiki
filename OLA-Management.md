@@ -96,4 +96,51 @@ Creating a table **glpi_olas**
 | internal_time_to_own          |    datetime   |      Yes  |   NULL   |
 | ttr_olaslevels_id             |    int(11)    |      No   |    0     |
 
+**glpi_slalevels** : 
+- Renaming the fields : 
+    * "slts_id" to "slas_id"
 
+
+Creating a table **glpi_olalevels_tickets**
+
+| Columns               |     Type        |   Null    | Default |
+| ----------------------| --------------- | ----------|---------|
+| id                    |    int(11)      |      No   |         |
+| tickets_id            |    int(11)      |      No   |    0    |
+| olalevels_id          |    int(11)      |      No   |    0    |
+| date                  |    datetime     |      Yes  |         |
+
+Creating a table **glpi_olalevelactions**
+
+| Columns               |     Type        |   Null    | Default |
+| ----------------------| --------------- | ----------|---------|
+| id                    |    int(11)      |    No     |         |
+| olalevels_id          |    int(11)      |    No     |    0    |
+| action_type           |   varchar(255)  |    Yes    |  NULL   |
+| field                 |   varchar(255)  |    Yes    |  NULL   |
+| value                 |   varchar(255)  |    Yes    |  NULL   |
+
+Creating a table **glpi_olalevelcriterias**
+
+| Columns               |     Type        |   Null    | Default |
+| ----------------------| --------------- | ----------|---------|
+| id                    |    int(11)      |    No     |         |
+| olalevels_id          |    int(11)      |    No     |    0    |
+| criteria              |   varchar(255)  |    Yes    |  NULL   |
+| condition             |    int(11)      |    No     |    0    |
+| pattern               |   varchar(255)  |    Yes    |  NULL   |
+
+Creating a table **glpi_olalevels**
+
+| Columns               |     Type        |   Null    | Default |
+| ----------------------| --------------- | ----------|---------|
+| id                    |    int(11)      |    No     |         |
+| name                  |    varchar(255) |    No     |    0    |
+| olas_id               |    int(11)      |    No     |    0    |
+| execution_time        |    int(11)      |    No     |         |
+| olas_id               |    int(11)      |    No     |    0    |
+| is_active             |    tinyint(1)   |    No     |    1    |
+| entities_id           |    int(11)      |    No     |    0    |
+| is_recursive          |    tinyint(1)   |    No     |    0    |
+| match                 |    char(10)     |    Yes    |  NULL   |
+| uuid                  |   varchar(255)  |    Yes    |  NULL   |
