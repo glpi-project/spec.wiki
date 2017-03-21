@@ -59,7 +59,6 @@ Adding the dates in the ticket for the takeover time and the internal resolution
 **glpi_slts** renamed to **glpi_slas**.
 - Renaming the fields : 
     * "slas_id" to "slms_id"
-    * "sla_waiting_duration" to "slm_waiting_duration"
 
 Creating a table **glpi_olas**
 
