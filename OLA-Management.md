@@ -143,3 +143,26 @@ Creating a table **glpi_olalevels**
 | is_recursive          |    tinyint(1)   |    No     |    0    |
 | match                 |    char(10)     |    Yes    |  NULL   |
 | uuid                  |   varchar(255)  |    Yes    |  NULL   |
+
+# Examples
+
+### Example 1: 
+
+| Group                 |     OLA         |  
+| ----------------------| --------------- | 
+| Group1                |      OLA 1      |
+| Group2                |                 |
+
+1. The Ticket is assigned to Group 1 => Triggering OLA 1
+2. The Ticket is assigned to Group 2 => OLA 1 continues
+3. The Ticket is re-assigned to Group 1 => OLA 1 resets to zero, a new resolution time is calculated.
+
+### Example 2:
+
+| Group                 |       OLA       |  
+| ----------------------| --------------- | 
+| Group1                |      OLA 1      |
+| Group2                |      OLA 1      |
+
+1. The Ticket is assigned to Group 1 => Triggering OLA 1
+2. The Ticket is assigned to Group 2 => OLA 1 resets to zero, a new resolution time is calculated.
