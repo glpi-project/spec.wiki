@@ -93,7 +93,7 @@ Creating a table **glpi_olas**
 | internal_time_to_resolve      |    datetime   |      Yes  |   NULL   |
 | internal_time_to_own          |    datetime   |      Yes  |   NULL   |
 | ttr_olaslevels_id             |    int(11)    |      No   |    0     |
-| sla_waiting_duration          |    int(11)    |      No   |    0     |
+| ola_waiting_duration          |    int(11)    |      No   |    0     |
 
 **glpi_slalevels** : 
 - Renaming the fields : 
