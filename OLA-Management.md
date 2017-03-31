@@ -81,7 +81,6 @@ Creating a table **glpi_olas**
 **glpi_tickets** : 
 - Renaming the fields : 
     * "due_date" to "time_to_resolve"
-    * "sla_waiting_duration" to "slm_waiting_duration"
     * "slts_tto_id" to "slas_tto_id"
     * "slts_ttr_id" to "slas_ttr_id"
 
@@ -94,6 +93,7 @@ Creating a table **glpi_olas**
 | internal_time_to_resolve      |    datetime   |      Yes  |   NULL   |
 | internal_time_to_own          |    datetime   |      Yes  |   NULL   |
 | ttr_olaslevels_id             |    int(11)    |      No   |    0     |
+| sla_waiting_duration          |    int(11)    |      No   |    0     |
 
 **glpi_slalevels** : 
 - Renaming the fields : 
