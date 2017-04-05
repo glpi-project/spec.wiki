@@ -95,6 +95,14 @@ Creating a table **glpi_olas**
 | ttr_olaslevels_id             |    int(11)    |      No   |    0     |
 | ola_waiting_duration          |    int(11)    |      No   |    0     |
 
+**glpi_changes** : 
+- Renaming the fields : 
+    * "due_date" to "time_to_resolve"
+
+**glpi_problems** : 
+- Renaming the fields : 
+    * "due_date" to "time_to_resolve"
+
 **glpi_slalevels** : 
 - Renaming the fields : 
     * "slts_id" to "slas_id"
