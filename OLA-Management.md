@@ -34,8 +34,8 @@ In the ticket interface, a new line is added to include support times and intern
 
 # Impact 
 
-Adding the dates in the ticket for the takeover time and the internal resolution time will involve various modifications in the core of GLPI:
-*  Added columns in the ticket list:
+Add the dates in the ticket for the takeover time and the internal resolution time will involve various modifications in the core of GLPI:
+*  Add columns in the ticket list:
    - Internal time to own
    - Internal time to own + Progress
    - Internal time to own exceedeed
@@ -46,11 +46,17 @@ Adding the dates in the ticket for the takeover time and the internal resolution
    - OLA time to resolve
    - OLA Escalation level
 
-* Added in the rules in the criteria and actions:
+* Add in the rules in the criteria and actions:
    - Criteria: OLA time to own
    - Criteria: OLA time to resolve
    - Action: OLA time to own
    - Action: OLA time to resolve
+
+Add tags in the notifications related to tickets:
+   - ##ticket.sla_tto##: SLA / Time to own
+   - ##ticket.sla_ttr##: SLA / Time to resolve
+   - ##ticket.ola_tto##: OLA / Internal time to own
+   - ##ticket.ola_ttr##: OLA / Internal time to resolve
 
 # Change in database
 
