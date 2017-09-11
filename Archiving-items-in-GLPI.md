@@ -26,18 +26,21 @@ Add a new right to archive items.
 ### Factorization
 
 It's mandatory to add the new field for each table having a is_deleted field.
+Manage deleted and archive items using Search::addDefaultWhere method.
 
-Factorize the core to automatically manage is_deleted and is_archive from DBIterator or CommonDBTM.
-=> this requires SELECT requests to be processed through DBIterator.
+### API changes
+
+Add a new flag to getItems to retrieve or not archived items.
 
 ### UI changes
 
-Switch from normal to archive mode but clicking on an icon from the search engine view. Same behavior as for the trash bin.
+Switch from normal to archive mode but clicking on an icon from the search engine view. Same behaviour as for the trash bin.
+Change the background colour to indicate that we're in archive mode.
 
 Questions : 
 
 - how to display deleted content ? (for example deleted tickets on a computer page)
-
+- should archived elements be displayed in connection tabs (for example connections for a computer) ?
 
 ### Impact on plugins
 
