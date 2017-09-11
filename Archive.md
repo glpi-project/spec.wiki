@@ -14,11 +14,14 @@ Cons :
 
 ## Proposal 
 
+
 ### New field
 
 Add a new boolean field in each asset table __is_archived__. 
 - is_archived = 0 : the item is not archived
 - is_archived = 1 : the item is archived
+
+Add a new right to archive items.
 
 ### Factorization
 
@@ -30,3 +33,14 @@ Factorize the core to automatically manage is_deleted and is_archive from DBIter
 ### UI changes
 
 Switch from normal to archive mode but clicking on an icon from the search engine view. Same behavior as for the trash bin.
+
+Questions : 
+
+- how to display deleted content ? (for example deleted tickets on a computer page)
+
+
+### Impact on plugins
+
+Plugins need to be adapted to handle the archive feature.
+
+- the __uninstall__ plugin should handle archive as an option
