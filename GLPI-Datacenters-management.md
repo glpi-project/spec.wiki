@@ -1,3 +1,166 @@
+# THIS IS A DRAFT
+
 # Goal
 
-Reintegrate and improve the [Racks plugin](http://plugins.glpi-project.org/#/plugin/racks).
+* Integration of [racks](http://plugins.glpi-project.org/#/plugin/racks) plugin
+* visualizations
+* Automatic inventory
+
+## Inspirations
+
+* http://ralph.allegro.tech/
+* http://plugins.glpi-project.org/#/plugin/racks
+* http://imgur.com/AXomyhJ
+* https://www.youtube.com/watch?v=fpMVRG9bPeA&feature=youtu.be&t=322
+* http://www.device42.com/features/
+* https://github.com/digitalocean/netbox
+* http://www.centeros.com/
+* http://opendcim.org/
+
+## Features
+
+### Datacenter
+
+A datacenter could be described by:
+- a name
+- an entity (and its recursivity)
+- a location
+- a deletion flag
+- a date of creation
+- a date of modification
+
+### Server Room
+
+A room could be described by:
+- a name
+- an entity (and its recursivity)
+- a location
+- dimensions (col/rows to limit grid view)
+- a parent datacenter relation
+- a deletion flag
+- a date of creation
+- a date of modification
+
+A Datacenter sub-menu could be inserted in the management menu of GLPI.
+
+Here is the additional relations:
+
+- Management (infocom)
+- Contract
+- Racks (see below)
+- Documents
+- Tickets/Problems/Changes
+- Notes
+- Historical
+
+A Server Room sub-menu could be inserted in the management menu of GLPI.
+
+We aim to provide a visualization displayed as a grid with racks in cells.
+We could add new racks directly on the grid (by clicking on a empty cell).
+Hovering a filled cell will display a tooltip with a resume of the rack (name, serial, filling state, ...). Drag and drop a rack will change its position. A click on link icon will redirect to the rack view.
+
+We will also provide a graphical switch to enable tabular data or viz mode (default mode).
+
+[RediPS drag library](https://www.redips.net/javascript/drag-and-drop-table-content/) has been used for drag and drop capabilities.
+![Room view](https://i.imgur.com/FzUe6se.png)
+
+### Rack
+
+A rack is an asset which could be described by:
+- a name
+- an entity (and its recursivity)
+- a location
+- a serial and an 'otherserial'
+- a model
+- a manufacturer
+- a type
+- a state
+- assigned to a technician or a group
+- has dimensions properties (width, height, depth)
+- a number of units (U)
+- could be templated
+- could be deleted (trash support)
+- have date of creation/modification
+- a parent room relation
+- a position in the room (x,y)
+- a background color (for visualization)
+- maximum power (in watts)
+- measured power (in watts)
+- maximum weight
+- a date of creation
+- a date of modification
+
+Would be displayed in the form:
+- computed power (in watts) from associated items 
+
+Here is the additional relations (tabs):
+
+- Management (infocom)
+- Contract
+- Items (see below)
+- Documents
+- Tickets/Problems/Changes
+- Notes
+- Historical
+
+A rack could be inserted in the Assets menu of GLPI.
+
+Each racks could have items, a table will describe their relation:
+
+- id of the parent rack
+- type of the item
+- id the item
+- a position in the rack (unit)
+- an orientation:
+    - front
+    - rear
+    - middle
+- a background color (for visualization)
+
+We want to provide a visual tab to display associated items.
+An hover on a line will display a resume of item.
+A click will redirect to it.
+And we can add a new relation by clicking on an empty line.
+
+![Rack view](https://i.imgur.com/IWRqygU.png)
+
+We will also provide a graphical switch to enable tabular data or viz mode (default mode) on the items tab.
+
+### Devices enhancement
+
+Here is the list of assets who can be inserted in a rack (from glpi core):
+- computers
+- network equipments
+- monitor
+- peripheral (KVM for example)
+
+Theses devices will need some additional information, we will attached theses to their models:
+- weight
+- units needed
+- depth (1, 1/2, 1/3, 1/4)
+- front/rear pictures (for visualization)
+- power connections
+- power consumption (in watt)
+
+A link allowing do display the item into the rack viz could be available in the main form.
+### Open questions/features (for a future version):
+
+- how we manage pdu/cdu
+- Cable management
+
+#### Chassis
+
+To complete
+
+#### Storage
+
+Add a new itemtype for storage.
+Might be : 
+- NAS
+- SAN
+- Tape 
+
+#### Items representation in racks
+
+If model device have pictures for their front/rear panel, we could replace colored rectangles in this view by it.
+Is so, we should add a configuration option (user preference) for enable/disable the replacement (readability). 
