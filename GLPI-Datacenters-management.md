@@ -135,7 +135,7 @@ Here is the list of assets who can be inserted in a rack (from glpi core):
 - monitor
 - peripheral (KVM for example)
 
-Theses devices will need some additional information, we will attached theses to their models:
+Theses devices will need some additional informations that will be attached to their models:
 - weight
 - units needed
 - depth (1, 1/2, 1/3, 1/4)
