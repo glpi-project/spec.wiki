@@ -115,7 +115,6 @@ Each racks could have items, a table will describe their relation:
 - an orientation:
     - front
     - rear
-    - middle
 - a background color (for visualization)
 
 We want to provide a visual tab to display associated items.
