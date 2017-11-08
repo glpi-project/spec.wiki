@@ -62,7 +62,8 @@ Hovering a filled cell will display a tooltip with a resume of the rack (name, s
 We will also provide a graphical switch to enable tabular data or viz mode (default mode).
 
 [RediPS drag library](https://www.redips.net/javascript/drag-and-drop-table-content/) has been used for drag and drop capabilities.
-![Room view](https://i.imgur.com/FzUe6se.png)
+
+![Room view](https://framapic.org/VP7p4KD1fUp0/LS9YHoX5HvUf)
 
 ### Rack
 
