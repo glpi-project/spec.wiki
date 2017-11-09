@@ -116,6 +116,7 @@ Each racks could have items, a table will describe their relation:
     - front
     - rear
 - a background color (for visualization)
+- horizontal position for "half racks" (no, left or right)
 
 We want to provide a visual tab to display associated items.
 An hover on a line will display a resume of item.
@@ -141,6 +142,7 @@ Theses devices will need some additional informations that will be attached to t
 - front/rear pictures (for visualization)
 - power connections
 - power consumption (in watt)
+- half rack; for equipments that only take half a unit place
 
 A link allowing do display the item into the rack viz could be available in the main form.
 ### Open questions/features (for a future version):
