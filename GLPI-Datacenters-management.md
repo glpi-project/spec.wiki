@@ -123,7 +123,7 @@ An hover on a line will display a resume of item.
 A click will redirect to it.
 And we can add a new relation by clicking on an empty line.
 
-![Rack view](https://i.imgur.com/IWRqygU.png)
+![Rack view](https://framapic.org/uq21J5mMxGpl/eiDybEKmbKg7.png)
 
 We will also provide a graphical switch to enable tabular data or viz mode (default mode) on the items tab.
 
