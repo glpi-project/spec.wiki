@@ -198,17 +198,6 @@ Each chassis could have items, a table will describe their relation:
 - type of the item
 - id the item
 - a position in the chassis
-- a background color (for visualization)
-
-We want to provide a visual tab to display associated items.
-An hover on a line will display a resume of item.
-A click will redirect to it.
-And we can add a new relation by clicking on an empty line.
-
-![Chassis view -- NOT YET DONE](https://framapic.org/uq21J5mMxGpl/eiDybEKmbKg7.png)
-
-We will also provide a graphical switch to enable tabular data or viz mode (default mode) on the items tab.
-
 
 #### Blade servers
 
