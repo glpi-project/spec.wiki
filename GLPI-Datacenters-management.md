@@ -43,7 +43,7 @@ A room could be described by:
 
 A Datacenter sub-menu could be inserted in the management menu of GLPI.
 
-Here is the additional relations:
+Here are the additional relations (tabs):
 
 - Management (infocom)
 - Contract
@@ -94,7 +94,7 @@ A rack is an asset which could be described by:
 Would be displayed in the form:
 - computed power (in watts) from associated items 
 
-Here is the additional relations (tabs):
+Here are the additional relations (tabs):
 
 - Management (infocom)
 - Contract
@@ -181,6 +181,15 @@ A chassis model could be described by:
 
 - a name
 - properties defined in [[devices enhancement|GLPI-Datacenters-management#devices-enhancement]]
+
+Here are the additional relations (tabs):
+
+- Management (infocom)
+- Contract
+- Items
+- Documents
+- Tickets/Problems/Changes
+- Notes Historical
 
 #### Blade servers
 
