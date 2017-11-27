@@ -199,3 +199,7 @@ To be done
 
 If model device have pictures for their front/rear panel, we could replace colored rectangles in this view by it.
 Is so, we should add a configuration option (user preference) for enable/disable the replacement (readability). 
+
+#### Racks photos
+
+Add photos to racks (one or more) as a representation of what it looks like currently.
