@@ -134,6 +134,7 @@ Here is the list of assets who can be inserted in a rack (from glpi core):
 - network equipments
 - monitor
 - peripheral (KVM for example)
+- Chassis
 
 Theses devices will need some additional informations that will be attached to their models:
 - weight
@@ -145,10 +146,6 @@ Theses devices will need some additional informations that will be attached to t
 - half rack; for equipments that only take half a unit place
 
 A link allowing do display the item into the rack viz could be available in the main form.
-
-### Blade servers
-
-To be done
 
 ### Storage
 
@@ -166,7 +163,28 @@ Might be :
 
 #### Chassis
 
-To complete
+A chassis could be described by:
+
+- a name
+- an entity (and its recursivity)
+- a location
+- a deletion flag
+- a date of creation
+- a date of modification
+- a serial number
+- a model
+- an orientation (horizontal or vertical)
+- a number of power suppplies (up to 6)
+- a management IP address (and a MAC address)
+
+A chassis model could be described by:
+
+- a name
+- properties defined in [[devices enhancement|GLPI-Datacenters-management#devices-enhancement]]
+
+#### Blade servers
+
+To be done
 
 #### Items representation in racks
 
