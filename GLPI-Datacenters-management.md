@@ -169,6 +169,7 @@ A chassis could be described by:
 - a name
 - an entity (and its recursivity)
 - a location
+- assigned to a technician or a group
 - a deletion flag
 - a date of creation
 - a date of modification
