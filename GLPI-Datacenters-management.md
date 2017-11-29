@@ -211,3 +211,4 @@ Is so, we should add a configuration option (user preference) for enable/disable
 #### Racks photos
 
 Add photos to racks (one or more) as a representation of what it looks like currently.
+Example: https://repository.opendcim.org/
