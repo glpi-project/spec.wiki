@@ -178,6 +178,8 @@ A chassis could be described by:
 - an orientation (horizontal or vertical)
 - a number of power suppplies (up to 6)
 - a management IP address (and a MAC address)
+- could be templated
+- could be deleted (trash support)
 
 A chassis model could be described by:
 
