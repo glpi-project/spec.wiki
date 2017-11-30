@@ -162,9 +162,9 @@ Might be :
 - Cable management
 - Global power management
 
-#### Chassis
+#### Enclosure (Chassis)
 
-A chassis could be described by:
+An enclosure could be described by:
 
 - a name
 - an entity (and its recursivity)
@@ -179,8 +179,9 @@ A chassis could be described by:
 - a management IP address (and a MAC address)
 - could be templated
 - could be deleted (trash support)
+- a state
 
-A chassis model could be described by:
+An enclosure model could be described by:
 
 - a name
 - properties defined in [[devices enhancement|GLPI-Datacenters-management#devices-enhancement]]
@@ -194,16 +195,12 @@ Here are the additional relations (tabs):
 - Tickets/Problems/Changes
 - Notes Historical
 
-Each chassis could have items, a table will describe their relation:
+Each enclosure could have items, a table will describe their relation:
 
-- id of the parent chassis
+- id of the parent enclosure
 - type of the item
 - id the item
-- a position in the chassis
-
-#### Blade servers
-
-To be done
+- a position in the enclosure
 
 #### Items representation in racks
 
