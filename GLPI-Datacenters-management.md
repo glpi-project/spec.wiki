@@ -156,13 +156,7 @@ Might be :
 - SAN
 - Tape 
 
-### Open questions/features (for a future version):
-
-- how we manage pdu/cdu
-- Cable management
-- Global power management
-
-#### Enclosure (Chassis)
+### Enclosure (Chassis)
 
 An enclosure could be described by:
 
@@ -201,6 +195,12 @@ Each enclosure could have items, a table will describe their relation:
 - type of the item
 - id the item
 - a position in the enclosure
+
+### Open questions/features (for a future version):
+
+- how we manage pdu/cdu
+- Cable management
+- Global power management
 
 #### Items representation in racks
 
