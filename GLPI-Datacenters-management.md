@@ -246,7 +246,7 @@ Each PDU may be linked to a high voltage power supply.
 
 PDUs may have several plug types.
 
-Uninterruptible power supplies; from a GLPI point of view are PDUs with a battery componentn attached. Batteries components may have an additional live time field added.
+Uninterruptible power supplies; from a GLPI point of view are PDUs with a battery component attached. Batteries components may have an additional live time field added.
 
 #### Items representation in racks
 
