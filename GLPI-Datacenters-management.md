@@ -196,11 +196,57 @@ Each enclosure could have items, a table will describe their relation:
 - id the item
 - a position in the enclosure
 
+Also, enclosures may be linked to some components:
+- one or several power supplies,
+- a network port,
+- (a network card maybe?)
+
+
 ### Open questions/features (for a future version):
 
 - how we manage pdu/cdu
 - Cable management
 - Global power management
+
+#### Power distribution units (PDU)
+
+PDUs can mainly be considered as simple power strips.
+
+A PDU could be described by:
+- a name
+- an entity (and its recursivity)
+- a location
+- assigned to a technician or a group
+- a date of creation
+- a date of modification
+- a serial number
+- a model
+- an orientation (horizontal or vertical)
+- a management IP address (and a MAC address)
+- could be templated
+- could be deleted (trash support)
+- a state
+
+Here are the additional relations (tabs):
+
+- Management (infocom)
+- Contract
+- Items
+- Documents
+- Tickets/Problems/Changes
+- Notes Historical
+
+A PDU model could be described by:
+
+- a name
+- a rackable state (some are rackables, not others).
+
+A PDU can be attached to a rack; either in a U (for rackables ones), or on left/right (maybe top/bottom as well?).
+Each PDU may be linked to a high voltage power supply.
+
+PDUs may have several plug types.
+
+Uninterruptible power supplies; from a GLPI point of view are PDUs with a battery componentn attached. Batteries components may have an additional live time field added.
 
 #### Items representation in racks
 
