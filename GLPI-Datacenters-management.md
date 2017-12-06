@@ -221,6 +221,7 @@ A PDU could be described by:
 - a date of modification
 - a serial number
 - a model
+- a type
 - an orientation (horizontal or vertical)
 - a management IP address (and a MAC address)
 - could be templated
