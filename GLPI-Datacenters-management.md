@@ -58,7 +58,7 @@ A Server Room sub-menu could be inserted in the management menu of GLPI.
 
 We aim to provide a visualization displayed as a grid with racks in cells.
 We could add new racks directly on the grid (by clicking on a empty cell).
-Hovering a filled cell will display a tooltip with a resume of the rack (name, serial, filling state, ...). Drag and drop a rack will change its position. A click on link icon will redirect to the rack view.
+Hovering a filled cell will display a tooltip with a resume of the rack (name, serial, filling state, inventory number, ...). Drag and drop a rack will change its position. A click on link icon will redirect to the rack view.
 
 We will also provide a graphical switch to enable tabular data or viz mode (default mode).
 
