@@ -223,7 +223,6 @@ Here are the additional relations (tabs):
 
 - Management (infocom)
 - Contract
-- Items
 - Documents
 - Tickets/Problems/Changes
 - Notes Historical
