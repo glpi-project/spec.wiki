@@ -62,9 +62,7 @@ Hovering a filled cell will display a tooltip with a resume of the rack (name, s
 
 We will also provide a graphical switch to enable tabular data or viz mode (default mode).
 
-[RediPS drag library](https://www.redips.net/javascript/drag-and-drop-table-content/) has been used for drag and drop capabilities.
-
-![Room view](https://framapic.org/VP7p4KD1fUp0/LS9YHoX5HvUf)
+![Room view](https://framapic.org/hvce420KcvjP/O3Dlw273uv8s.png)
 
 ### Rack
 
@@ -124,7 +122,7 @@ An hover on a line will display a resume of item.
 A click will redirect to it.
 And we can add a new relation by clicking on an empty line.
 
-![Rack view](https://framapic.org/uq21J5mMxGpl/eiDybEKmbKg7.png)
+![Rack view](https://framapic.org/JDKfvaWdCJjj/KttACiH93sKx.png)
 
 We will also provide a graphical switch to enable tabular data or viz mode (default mode) on the items tab.
 
