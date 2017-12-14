@@ -199,14 +199,7 @@ Also, enclosures may be linked to some components:
 - a network port,
 - (a network card maybe?)
 
-
-### Open questions/features (for a future version):
-
-- how we manage pdu/cdu
-- Cable management
-- Global power management
-
-#### Power distribution units (PDU)
+### Power distribution units (PDU)
 
 PDUs can mainly be considered as simple power strips.
 
@@ -246,6 +239,11 @@ Each PDU may be linked to a high voltage power supply.
 PDUs may have several plug types.
 
 Uninterruptible power supplies; from a GLPI point of view are PDUs with a battery component attached. Batteries components may have an additional live time field added.
+
+### Open questions/features (for a future version):
+
+- Cable management
+- Global power management
 
 #### Items representation in racks
 
