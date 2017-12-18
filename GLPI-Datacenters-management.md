@@ -146,6 +146,13 @@ Theses devices will need some additional informations that will be attached to t
 
 A link allowing do display the item into the rack viz could be available in the main form.
 
+#### Items representation in racks
+
+If model device have pictures for their front/rear panel, we could replace colored rectangles in this view by it.
+Is so, we should add a configuration option (user preference) for enable/disable the replacement (readability). 
+
+Example: https://repository.opendcim.org/
+
 ### Storage
 
 Add a new itemtype for storage.
@@ -243,13 +250,6 @@ Uninterruptible power supplies; from a GLPI point of view are PDUs with a batter
 
 - Cable management
 - Global power management
-
-#### Items representation in racks
-
-If model device have pictures for their front/rear panel, we could replace colored rectangles in this view by it.
-Is so, we should add a configuration option (user preference) for enable/disable the replacement (readability). 
-
-Example: https://repository.opendcim.org/
 
 #### Racks photos
 
