@@ -232,7 +232,7 @@ A PDU model could be described by:
 - a name
 - a rackable state (some are rackables, not others).
 
-A PDU can be attached to a rack; either in a U (for rackables ones), or on left/right (maybe top/bottom as well?).
+A PDU can be attached to a rack. Some of them are 'simply' rackable; others may be on rear bottom, left or right.
 Each PDU may be linked to a high voltage power supply.
 
 PDUs may have several plug types.
