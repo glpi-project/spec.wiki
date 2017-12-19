@@ -2,7 +2,6 @@
 
 * Integration of [racks](http://plugins.glpi-project.org/#/plugin/racks) plugin
 * visualizations
-* Automatic inventory
 
 ## Inspirations
 
@@ -248,6 +247,7 @@ Uninterruptible power supplies; from a GLPI point of view are PDUs with a batter
 
 - Cable management
 - Global power management
+- Automatic inventory
 
 #### Racks photos
 
