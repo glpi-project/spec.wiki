@@ -1,5 +1,3 @@
-# THIS IS A DRAFT
-
 # Goal
 
 * Integration of [racks](http://plugins.glpi-project.org/#/plugin/racks) plugin
